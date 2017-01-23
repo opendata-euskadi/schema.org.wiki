@@ -1,6 +1,10 @@
-# Material
+# Material educativo
 
 [Slides cursillo](http://slides.com/mikel-egana-aranguren/schema-ejie#)
+
+# Información interesante
+
+[Web Data Commons](http://webdatacommons.org/structureddata/2016-10/stats/how_to_get_the_data.html)
 
 # Herramientas
 
