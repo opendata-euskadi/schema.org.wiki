@@ -4,6 +4,7 @@ Es interesante seguir el modelo de desarrollo que siguen en Schema.org para mant
 
 Para ello, partiendo del repositorio Schema.org, se hará una versión reducida  de schema que contenga los términos del Gob. Vasco (Persona, Equipamiento, Entidad), pero se aprovechará la infraestructura técnica de Schema ya existente.
 
-# Modelo de desarrollo Schema
+# Modelo de desarrollo Schema en Gobierno Vasco
 
-El núcleo de schema es un documento RDFa 
+El núcleo de Schema es un documento RDFa (https://github.com/schemaorg/schemaorg/blob/sdo-callisto/data/schema.rdfa, http://schema.org/docs/schema_org_rdfa.html), del que se genera la versión Web (http://schema.org/Person). Schema **es** ese documento: por hacer una analogía con el mundo de la programación, ese documento contiene el código y los comentarios. Eso permite que el desarrollo de Schema se haga sobre GitHub de una manera pública: por ejemplo, cualquier ciudadano puede proponer añadir Evento al dominio de la propiedad Audience (https://github.com/schemaorg/schemaorg/pull/1475/files). Más importante, hay un Schema "Machine Friendly": cualquiera puede extraer el RDF del documento.
+
