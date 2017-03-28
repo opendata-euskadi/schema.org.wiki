@@ -6,6 +6,8 @@
 
 [Web Data Commons](http://webdatacommons.org/structureddata/2016-10/stats/how_to_get_the_data.html)
 
+[Datos que recoge Google](http://www.slideshare.net/SearchMarketingExpo/successful-seo-with-structured-data-markup-by-aaron-bradley/21?src=clipshare)
+
 # Herramientas
 
 [Google Search console](https://www.google.com/webmasters/tools/home)
