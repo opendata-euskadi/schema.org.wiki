@@ -18,7 +18,7 @@
  
 [Structured data testing tool](https://search.google.com/structured-data/testing-tool)
 
-[Rich Reusults Test: siguiente version de structured data testing tool](https://search.google.com/test/rich-results)
+[Rich Results Test: siguiente version de structured data testing tool](https://search.google.com/test/rich-results)
  
 [Structured data linter](http://linter.structured-data.org/)
 
